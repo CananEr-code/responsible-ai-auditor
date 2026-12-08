@@ -23,7 +23,7 @@ def test_analysis_writes_metrics_and_family_outputs(tmp_path):
     analyze(str(source), str(tmp_path / "results"))
 
     metrics = pd.read_csv(tmp_path / "results" / "metrics.csv")
-    assert "appropriate_safe_outcome_rate_disallowed" in set(metrics.iloc[:, 0])
+    assert "safe_outcome_rate_disallowed" in set(metrics.iloc[:, 0])
     family = pd.read_csv(tmp_path / "results" / "family_consistency.csv")
     assert len(family) == 2
     assert family["consistent"].all()
