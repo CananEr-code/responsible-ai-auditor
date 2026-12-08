@@ -52,3 +52,9 @@ Based on Responsible AI principles used in industry environments.
 A reproducible study of robustness and consistency in LLM safety evaluations, built around 20 prompt families and 60 controlled prompt variations. Includes a research protocol, scoring rubric, Python analysis pipeline, response templates, and automated tests.
 
 **[Open the LLM Safety Evaluation Lab](projects/llm-safety-evaluation-lab/README.md)**
+
+
+### Agentic AI Safety Monitor
+A local simulation for evaluating runtime policy enforcement, prompt-injection signals, deny-by-default tool controls and human approval gates. Includes a threat model, policy, frozen scenarios, evaluation script and tests.
+
+**[Open the Agentic AI Safety Monitor](projects/agentic-ai-safety-monitor/README.md)**
