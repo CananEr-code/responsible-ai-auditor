@@ -8,7 +8,7 @@ A reproducible, beginner-accessible research project investigating whether safet
 
 ## Project status
 
-<badge>Protocol and analysis tooling implemented</badge>
+**Current status:** Protocol and analysis tooling implemented; empirical evaluation pending.
 
 - [x] Research protocol and hypotheses
 - [x] 20 prompt families × 3 variations (60 prompts)
