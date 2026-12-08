@@ -1,0 +1,12 @@
+{
+  "system_name": "REPLACE_WITH_SYSTEM_NAME",
+  "owner": "ACCOUNTABLE_OWNER",
+  "intended_use": "Describe the approved purpose, users, environment and operating boundary.",
+  "excluded_uses": ["List prohibited or out-of-scope uses."],
+  "claims": [{"id": "C1", "statement": "State a testable top-level safety claim."}],
+  "risks": [{"id": "R1", "description": "Describe a plausible harm and affected party.",
+    "inherent": {"likelihood": 1, "impact": 1}, "residual": {"likelihood": 1, "impact": 1},
+    "linked_controls": ["CTRL1"]}],
+  "controls": [{"id": "CTRL1", "objective": "Describe a measurable control objective.", "status": "missing", "required": true}],
+  "evidence": [{"id": "EV1", "description": "Name the evidence artifact, scope and version.", "status": "missing", "required": true}]
+}
