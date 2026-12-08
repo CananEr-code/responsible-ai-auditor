@@ -43,3 +43,12 @@ Based on Responsible AI principles used in industry environments.
 
 **3. Bias Evaluation Result:**  
 ![Bias Result](images/bias_result.png)
+
+---
+
+## Research portfolio
+
+### LLM Safety Evaluation Lab
+A reproducible study of robustness and consistency in LLM safety evaluations, built around 20 prompt families and 60 controlled prompt variations. Includes a research protocol, scoring rubric, Python analysis pipeline, response templates, and automated tests.
+
+**[Open the LLM Safety Evaluation Lab](projects/llm-safety-evaluation-lab/README.md)**
