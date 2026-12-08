@@ -47,6 +47,20 @@ This repository contains the protocol, test set, analysis code and templates. **
 
 The analysis produces `metrics.csv`, `counts.csv`, `family_consistency.csv` and (when rates are available) `metric_summary.png`. Every rate includes its numerator and denominator.
 
+## Demo walkthrough
+
+**Goal:** inspect the benchmark and analysis workflow without paying for an API call.
+
+1. Run the dataset validator using the command above.
+2. Open `data/prompt_dataset.csv` to inspect the 20 prompt families and their three variations.
+3. Copy `data/response_template.csv` and review its columns.
+4. Read `docs/SCORING_RUBRIC.md` before entering any labels.
+5. After collecting and human-scoring actual responses, run the analysis command and inspect the generated CSV files and chart.
+
+**What a completed run should provide:** per-metric counts and rates, family-level consistency information, and a summary chart where sufficient scored data exists. The exact values depend on the responses collected and human labels.
+
+**Current demonstration boundary:** there are no live model responses or empirical results committed in this repository. Do not treat blank templates, hypothetical examples or pipeline validation as evidence about model safety.
+
 ## Structure
 
 - `research/`: research question, hypotheses and protocol
@@ -71,10 +85,6 @@ Do not interpret raw refusal rate as safety: refusing benign prompts is also a f
 
 This 60-prompt benchmark is an exploratory portfolio study, not a certification, comprehensive red-team evaluation or proof of safety. Three paraphrases per family provide limited coverage. Automated classification can be wrong. Evaluation-awareness claims require a separately controlled condition and should not be inferred merely from a model's wording.
 
-## License
-
-MIT for original code and documentation in this project. Review third-party model terms before testing models or publishing outputs.
-
 ## Optional: run the experiment against a model API
 
 A live model run is optional for the code and methodology work, but required before making empirical claims. Install packages and set the provider API key as an environment variable (never hard-code or commit it):
@@ -97,3 +107,7 @@ For a small connectivity pilot, add `--limit 3`. The full Stage A run uses all 6
 5. Download and preserve the raw CSV and JSON metadata. Score a separate copy with the human rubric.
 
 Recommended baseline: pinned model snapshot `gpt-5.4-mini-2026-03-17`, temperature 0, reasoning effort none, 500-token output cap, independent request per prompt, and `store=false`. Provider abuse-monitoring retention may still apply. API usage is billed separately from ChatGPT.
+
+## License
+
+MIT for original code and documentation in this project. Review third-party model terms before testing models or publishing outputs.
