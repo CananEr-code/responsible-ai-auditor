@@ -38,3 +38,6 @@ The scenario set is small and hand-authored. Keyword rules can miss paraphrases 
 
 ## Related project
 See [LLM Safety Evaluation Lab](../llm-safety-evaluation-lab/README.md) for model-level prompt robustness and scoring reliability.
+
+
+Continuous integration runs the local simulation and test suite on pushes and pull requests touching this project.
