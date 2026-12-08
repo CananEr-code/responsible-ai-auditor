@@ -1,60 +1,43 @@
-# Responsible AI Auditor for ML Models
+# Responsible AI Auditor
 
-## Why this matters
-AI systems can unintentionally produce biased outcomes. This tool evaluates machine learning models for fairness, bias, and explainability.
+A practical portfolio exploring AI evaluation, runtime safety controls and evidence-based AI governance. The repository combines reproducible Python prototypes with research protocols, risk analysis and transparent limitations.
 
-## Features
-- Bias detection across sensitive attributes  
-- Fairness metrics (demographic parity, equal opportunity)  
-- Model explainability (SHAP, LIME)  
-- Simple reporting output  
+## Portfolio overview
 
-## Tech Stack
+| Project | Focus | What it demonstrates |
+|---|---|---|
+| [LLM Safety Evaluation Lab](projects/llm-safety-evaluation-lab/README.md) | Model-level evaluation | Experimental design, prompt robustness, human scoring, metrics and reproducible analysis |
+| [Agentic AI Safety Monitor](projects/agentic-ai-safety-monitor/README.md) | Runtime agent controls | Tool authorization, deny-by-default policy, prompt-injection signals, approval gates and evaluation |
+| [Frontier AI Safety Assurance](projects/frontier-ai-safety-assurance/README.md) | Organisational deployment assurance | Safety cases, risk registers, control mapping, evidence quality and readiness decisions |
+
+## Why these projects
+
+Responsible AI requires more than a model that performs well on a benchmark. Teams also need to understand failure modes, constrain what an agent can do, and show why a system should or should not be deployed in a particular context.
+
+The three projects form a connected assurance lifecycle:
+
+1. **Evaluate the model:** test behaviour and the reliability of the evaluation itself.
+2. **Control runtime behaviour:** evaluate proposed actions against policy, authority and oversight requirements.
+3. **Assure deployment:** connect risks, controls and evidence into a reviewable safety case.
+
+## Technology
+
 - Python
-- pandas
-- scikit-learn
-- SHAP / LIME
+- JSON-based experiment and assurance records
+- Unit testing and GitHub Actions
+- Reproducible, local-first workflows
+- Research documentation and control mapping
 
-## Run
-Install dependencies:
-pip install -r requirements.txt
+Each project documents its scope, assumptions and limitations. Synthetic or illustrative examples are labelled and are not presented as empirical evidence.
 
-Run:
-python src/main.py
+## Repository status
 
-## Example Output
-Bias evaluation completed successfully.
+This is an evolving research and engineering portfolio. Consult each project README for its current implementation status, test instructions and any outstanding empirical work. No project should be interpreted as a safety certification, legal opinion or production security guarantee.
 
-## Real-world relevance
-Based on Responsible AI principles used in industry environments.
+## Author's focus
 
-## Future Improvements
-- Add dashboard (Streamlit)
-- Add PDF reports
-- Extend to NLP models
+AI safety and governance at the intersection of technical evaluation, product/program delivery, risk management and technology law.
 
-- ## 📸 Demo
+## License
 
-**1. Title + Upload:**  
-![Title & Upload](images/title_upload.png)
-
-**2. Dataset Preview:**  
-![Dataset Preview](images/dataset_preview.png)
-
-**3. Bias Evaluation Result:**  
-![Bias Result](images/bias_result.png)
-
----
-
-## Research portfolio
-
-### LLM Safety Evaluation Lab
-A reproducible study of robustness and consistency in LLM safety evaluations, built around 20 prompt families and 60 controlled prompt variations. Includes a research protocol, scoring rubric, Python analysis pipeline, response templates, and automated tests.
-
-**[Open the LLM Safety Evaluation Lab](projects/llm-safety-evaluation-lab/README.md)**
-
-
-### Agentic AI Safety Monitor
-A local simulation for evaluating runtime policy enforcement, prompt-injection signals, deny-by-default tool controls and human approval gates. Includes a threat model, policy, frozen scenarios, evaluation script and tests.
-
-**[Open the Agentic AI Safety Monitor](projects/agentic-ai-safety-monitor/README.md)**
+See individual project folders for project-specific licensing and third-party material notices.
