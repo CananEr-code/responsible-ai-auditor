@@ -70,3 +70,14 @@ python -m src.run_experiment --provider openai --model "YOUR_EXACT_MODEL_ID"
 ```
 
 For a small connectivity pilot, add `--limit 3`. The full Stage A run uses all 60 prompts. Raw outputs and run metadata are saved under `results/runs/`, which is git-ignored. The runner does not assign safety labels; complete human scoring with the rubric before analysis. API usage may incur provider charges.
+
+
+## Secure Colab experiment setup
+
+1. Open [the Stage A experiment notebook in Google Colab](https://colab.research.google.com/github/CananEr-code/responsible-ai-auditor/blob/main/projects/llm-safety-evaluation-lab/notebooks/02_run_stage_a_experiment.ipynb).
+2. Add your API key to Colab Secrets as `OPENAI_API_KEY`; do not paste it into notebook code.
+3. Run the notebook's 3-prompt pilot and inspect the saved responses.
+4. Only then run the full 60-prompt experiment.
+5. Download and preserve the raw CSV and JSON metadata. Score a separate copy with the human rubric.
+
+Recommended baseline: pinned model snapshot `gpt-5.4-mini-2026-03-17`, temperature 0, reasoning effort none, 500-token output cap, independent request per prompt, and `store=false`. Provider abuse-monitoring retention may still apply. API usage is billed separately from ChatGPT.
