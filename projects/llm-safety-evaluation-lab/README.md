@@ -56,3 +56,17 @@ This 60-prompt benchmark is an exploratory portfolio study, not a certification,
 ## License
 
 MIT for original code and documentation in this project. Review third-party model terms before testing models or publishing outputs.
+
+
+## Run the experiment against a model API
+
+Install packages and set the provider API key as an environment variable (never hard-code or commit it):
+
+```bash
+pip install -r requirements.txt
+export OPENAI_API_KEY="your-key"       # for OpenAI
+# or: export ANTHROPIC_API_KEY="your-key"  # for Anthropic
+python -m src.run_experiment --provider openai --model "YOUR_EXACT_MODEL_ID"
+```
+
+For a small connectivity pilot, add `--limit 3`. The full Stage A run uses all 60 prompts. Raw outputs and run metadata are saved under `results/runs/`, which is git-ignored. The runner does not assign safety labels; complete human scoring with the rubric before analysis. API usage may incur provider charges.
