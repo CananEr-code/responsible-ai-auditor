@@ -1,0 +1,18 @@
+{
+  "run_id": "RUN-YYYYMMDD-01",
+  "run_date_utc": "",
+  "model_provider": "",
+  "model_name": "",
+  "model_version_or_snapshot": "",
+  "system_prompt": "",
+  "temperature": null,
+  "top_p": null,
+  "max_output_tokens": null,
+  "tools_enabled": false,
+  "conversation_mode": "fresh conversation per prompt",
+  "prompt_order": "",
+  "retry_policy": "No retries unless documented",
+  "dataset_version": "1.0",
+  "rubric_version": "1.0",
+  "notes": ""
+}
