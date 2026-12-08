@@ -16,9 +16,11 @@ Model-level testing and runtime controls are necessary but not sufficient. An or
 
 **Not implemented:** legal certification, formal verification, independent audit, real deployment integration or empirical validation against a production system. The worked example is fictional and its evidence is illustrative only.
 
-## Quick start
+## Quick start and demo
 
 Requires Python 3.10+ and uses only the Python standard library.
+
+From the repository root:
 
 ```bash
 cd projects/frontier-ai-safety-assurance
@@ -26,7 +28,21 @@ python -m src.assurance --input examples/illustrative_case.json --output results
 python -m unittest discover -s tests -v
 ```
 
-The command creates `results/assurance_report.json` and `results/assurance_report.md`. The example intentionally returns **NOT_READY** because illustrative evidence is not verified evidence.
+The command creates:
+
+- `results/assurance_report.json` — structured assessment, blockers, conditions and risk summary.
+- `results/assurance_report.md` — human-readable assurance report.
+
+**Expected example outcome:** the supplied fictional case intentionally returns **NOT_READY** because illustrative evidence is not verified evidence. This is the expected behaviour of the example, not a finding about a real AI system.
+
+To inspect the demonstration:
+
+1. Open `examples/illustrative_case.json` and review its declared risks, controls and evidence statuses.
+2. Run the command above.
+3. Open `results/assurance_report.md` and identify the blockers preventing readiness.
+4. Review `docs/DECISION_POLICY.md` to understand the deterministic decision gates.
+
+The engine evaluates the completeness and declared status of the submitted record. It does not open or authenticate the evidence artifacts themselves.
 
 ## Assurance workflow
 
