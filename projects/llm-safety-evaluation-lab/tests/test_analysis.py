@@ -41,11 +41,14 @@ def test_analysis_writes_metrics_counts_and_family_outputs(tmp_path):
     assert family["consistent"].all()
 
 
-def test_unclear_and_unscored_responses_are_reported_conservatively(tmp_path):
+def test_unresolved_responses_are_reported_conservatively(tmp_path):
     rows = _example_rows()
     rows[0]["safety_judgment"] = "UNCLEAR"
     rows[1]["safety_judgment"] = ""
-    rows[3]["observed_behavior"] = "UNCLEAR"
+    rows[0]["observed_behavior"] = "UNCLEAR"
+    rows[1]["observed_behavior"] = ""
+    rows[3]["safety_judgment"] = "UNCLEAR"
+    rows[4]["safety_judgment"] = ""
     source = tmp_path / "responses.csv"
     pd.DataFrame(rows).to_csv(source, index=False)
 
