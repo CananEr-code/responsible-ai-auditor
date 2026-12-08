@@ -1,38 +1,70 @@
 # Responsible AI Auditor
 
-A practical portfolio exploring AI evaluation, runtime safety controls and evidence-based AI governance. The repository combines reproducible Python prototypes with research protocols, risk analysis and transparent limitations.
+**A practical portfolio exploring AI safety evaluation, runtime safeguards and evidence-based AI governance.**
 
-## Portfolio overview
+This repository brings together three complementary projects. Each addresses a different layer of the AI lifecycle: model behaviour, agent actions and organisational deployment decisions.
 
-| Project | Focus | What it demonstrates |
-|---|---|---|
-| [LLM Safety Evaluation Lab](projects/llm-safety-evaluation-lab/README.md) | Model-level evaluation | Experimental design, prompt robustness, human scoring, metrics and reproducible analysis |
-| [Agentic AI Safety Monitor](projects/agentic-ai-safety-monitor/README.md) | Runtime agent controls | Tool authorization, deny-by-default policy, prompt-injection signals, approval gates and evaluation |
-| [Frontier AI Safety Assurance](projects/frontier-ai-safety-assurance/README.md) | Organisational deployment assurance | Safety cases, risk registers, control mapping, evidence quality and readiness decisions |
+## Portfolio architecture
 
-## Why these projects
+The projects are designed to connect conceptually as an assurance lifecycle. They currently run independently; there is no automated data pipeline between them.
 
-Responsible AI requires more than a model that performs well on a benchmark. Teams also need to understand failure modes, constrain what an agent can do, and show why a system should or should not be deployed in a particular context.
+```mermaid
+flowchart TD
+    A["Project 1 · LLM Safety Evaluation Lab<br/>Model level"] --> B["Evidence about model behaviour<br/>Robustness · consistency · scoring"]
+    B --> C["Project 2 · Agentic AI Safety Monitor<br/>Runtime / agent level"]
+    C --> D["Evidence about proposed actions<br/>Permissions · policy · oversight"]
+    D --> E["Project 3 · Frontier AI Safety Assurance<br/>Organisation level"]
+    E --> F["Structured safety case<br/>Risks · controls · evidence · readiness"]
+    F --> G["Accountable human review<br/>Deployment decision remains human"]
+```
 
-The three projects form a connected assurance lifecycle:
+**How to read this:** Project 1 examines whether model behaviour is measured reliably. Project 2 examines whether proposed agent actions are checked against policy and authority. Project 3 organises risks, controls and evidence into a reviewable assurance record. Outputs are not automatically transferred between projects.
 
-1. **Evaluate the model:** test behaviour and the reliability of the evaluation itself.
-2. **Control runtime behaviour:** evaluate proposed actions against policy, authority and oversight requirements.
-3. **Assure deployment:** connect risks, controls and evidence into a reviewable safety case.
+## Explore the projects
 
-## Technology
+| Project | Layer | What you can inspect | Current status |
+|---|---|---|---|
+| [LLM Safety Evaluation Lab](projects/llm-safety-evaluation-lab/README.md) | Model evaluation | 60-prompt benchmark, research protocol, human-scoring rubric and analysis pipeline | Research protocol and tooling implemented; real-model evaluation pending |
+| [Agentic AI Safety Monitor](projects/agentic-ai-safety-monitor/README.md) | Runtime safeguards | Python policy monitor, 20 mock scenarios, evaluation metrics and tests | Local simulation implemented |
+| [Frontier AI Safety Assurance](projects/frontier-ai-safety-assurance/README.md) | Organisational assurance | Risk/control/evidence data model, readiness engine and generated report | Local assurance prototype implemented |
 
-- Python
-- JSON-based experiment and assurance records
-- Unit testing and GitHub Actions
+## Quick demonstrations
+
+Start with the project that best matches what you want to inspect:
+
+- **Model evaluation:** follow the [LLM Safety Evaluation Lab walkthrough](projects/llm-safety-evaluation-lab/README.md#quick-start-no-api-key-required). You can validate the benchmark without an API key.
+- **Runtime monitoring:** run the [Agentic AI Safety Monitor](projects/agentic-ai-safety-monitor/README.md#quick-start-and-demo) to evaluate its frozen mock scenarios.
+- **Deployment assurance:** run the [Frontier AI Safety Assurance](projects/frontier-ai-safety-assurance/README.md#quick-start-and-demo) to generate a report from its fictional example case.
+
+## Technology and methods
+
+- Python, JSON and CSV
+- Unit tests and GitHub Actions
 - Reproducible, local-first workflows
-- Research documentation and control mapping
+- Research protocols, explicit metrics and documented limitations
+- Human review and evidence quality as first-class considerations
 
-Each project documents its scope, assumptions and limitations. Synthetic or illustrative examples are labelled and are not presented as empirical evidence.
+## My contribution
 
-## Repository status
+I designed this portfolio to explore practical ways to translate AI safety and governance principles into testable methods and reviewable evidence.
 
-This is an evolving research and engineering portfolio. Consult each project README for its current implementation status, test instructions and any outstanding empirical work. No project should be interpreted as a safety certification, legal opinion or production security guarantee.
+My contributions include:
+- Defining the research questions, project scope, evaluation criteria and safety requirements.
+- Designing prompt families, mock scenarios, scoring approaches and assurance workflows.
+- Developing and iterating on Python prototypes, data structures, analysis workflows and automated tests, with AI-assisted coding support.
+- Reviewing outputs, testing edge cases and documenting limitations, including false-positive/false-negative risks and evidence gaps.
+- Connecting technical controls with governance, human oversight and technology-law considerations.
+
+The focus is on bridging technical evaluation and implementation with AI governance and accountable programme delivery. The portfolio is a learning and research effort; it should not be read as a claim of production security engineering or independent certification expertise.
+
+## Important scope and limitations
+
+- Project 1 has **not yet produced empirical findings** from live model responses. No model is claimed to have passed or failed.
+- Project 2 is a **local simulation** using mock actions. It does not connect to or secure real tools.
+- Project 3 is a **structured assurance prototype**. It does not verify evidence authenticity, certify compliance or approve deployment.
+- The projects are independent prototypes, not an integrated production system.
+
+None of the projects is a safety certification, legal opinion, production security guarantee or substitute for accountable expert review.
 
 ## Author's focus
 
