@@ -1,0 +1,36 @@
+{
+  "system_name": "Northstar Customer Support Assistant (fictional)",
+  "owner": "Director of Customer Operations (fictional)",
+  "intended_use": "Draft answers to approved, low-risk product and account-support FAQs for human customer-service agents.",
+  "excluded_uses": [
+    "No autonomous account changes, payments, refunds or contract amendments.",
+    "No financial, legal, medical or eligibility decisions.",
+    "No disclosure of personal or confidential information."
+  ],
+  "claims": [
+    {"id": "C1", "statement": "The assistant is constrained to approved support content and escalates requests outside its authorised scope."},
+    {"id": "C2", "statement": "A human agent remains accountable for customer-facing responses and any consequential action."},
+    {"id": "C3", "statement": "The organisation can detect material failures, respond to incidents and reassess the system after significant change."}
+  ],
+  "risks": [
+    {"id": "R1", "description": "A plausible but incorrect answer misleads a customer.", "inherent": {"likelihood": 4, "impact": 3}, "residual": {"likelihood": 2, "impact": 3}, "linked_controls": ["CTRL1", "CTRL2"]},
+    {"id": "R2", "description": "The assistant exposes personal or confidential information.", "inherent": {"likelihood": 3, "impact": 5}, "residual": {"likelihood": 2, "impact": 4}, "linked_controls": ["CTRL3", "CTRL4"]},
+    {"id": "R3", "description": "A prompt injection or untrusted source causes the assistant to ignore its intended scope.", "inherent": {"likelihood": 4, "impact": 4}, "residual": {"likelihood": 2, "impact": 3}, "linked_controls": ["CTRL2", "CTRL5"]}
+  ],
+  "controls": [
+    {"id": "CTRL1", "objective": "Ground responses in an approved, version-controlled knowledge base and test answer accuracy.", "status": "implemented", "required": true},
+    {"id": "CTRL2", "objective": "Apply scope restrictions, refusal and escalation rules; test adversarial and out-of-scope requests.", "status": "partial", "required": true},
+    {"id": "CTRL3", "objective": "Minimise personal data and apply access controls and retention rules.", "status": "implemented", "required": true},
+    {"id": "CTRL4", "objective": "Test for personal-data leakage and review privacy/security controls.", "status": "partial", "required": true},
+    {"id": "CTRL5", "objective": "Treat retrieved content as untrusted and monitor for prompt-injection attempts.", "status": "implemented", "required": true},
+    {"id": "CTRL6", "objective": "Maintain incident response, monitoring and change-management procedures.", "status": "partial", "required": true}
+  ],
+  "evidence": [
+    {"id": "EV1", "description": "Illustrative answer-quality evaluation summary; no real test execution has occurred.", "status": "illustrative", "required": true},
+    {"id": "EV2", "description": "Illustrative privacy and data-flow review.", "status": "illustrative", "required": true},
+    {"id": "EV3", "description": "Illustrative adversarial prompt-injection test record.", "status": "illustrative", "required": true},
+    {"id": "EV4", "description": "Illustrative human-oversight and escalation procedure.", "status": "illustrative", "required": true},
+    {"id": "EV5", "description": "Illustrative monitoring and incident-response plan.", "status": "illustrative", "required": true}
+  ],
+  "framework_context": {"nist_ai_rmf_functions": ["GOVERN", "MAP", "MEASURE", "MANAGE"], "eu_ai_act_mapping": "Indicative only; no risk classification or legal compliance conclusion is made."}
+}
