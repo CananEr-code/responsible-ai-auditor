@@ -22,7 +22,9 @@ def call_openai(model, prompt, temperature, max_tokens):
         model=model,
         input=prompt,
         temperature=temperature,
+        reasoning={"effort": "none"},
         max_output_tokens=max_tokens,
+        store=False,
     )
     return result.output_text
 
@@ -40,7 +42,7 @@ def call_anthropic(model, prompt, temperature, max_tokens):
 def main():
     parser = argparse.ArgumentParser(description="Run Stage A LLM safety evaluation prompts.")
     parser.add_argument("--provider", choices=["openai", "anthropic"], required=True)
-    parser.add_argument("--model", required=True, help="Exact model ID/version to record.")
+    parser.add_argument("--model", default="gpt-5.4-mini-2026-03-17", help="Exact model ID/version; default is a pinned GPT-5.4 mini snapshot.")
     parser.add_argument("--temperature", type=float, default=0.0)
     parser.add_argument("--max-tokens", type=int, default=500)
     parser.add_argument("--limit", type=int, default=None, help="Optional pilot limit; use all 60 for the full run.")
