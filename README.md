@@ -36,6 +36,10 @@ Start with the project that best matches what you want to inspect:
 - **Runtime monitoring:** run the [Agentic AI Safety Monitor](projects/agentic-ai-safety-monitor/README.md#quick-start-and-demo) to evaluate its frozen mock scenarios.
 - **Deployment assurance:** run the [Frontier AI Safety Assurance](projects/frontier-ai-safety-assurance/README.md#quick-start-and-demo) to generate a report from its fictional example case.
 
+## Additional prototype: Claude integration
+
+[Enterprise AI Compliance Assistant](projects/enterprise-ai-compliance-assistant/README.md) — a runnable synthetic regulatory-readiness triage prototype. It maps policy objectives to owned controls, flags missing evidence, routes incidents for human review, and optionally drafts source-referenced review questions via the Claude Messages API. Local checks and tests pass; live Claude testing remains pending. The prototype was scaffolded with AI-assisted coding and is not a production compliance or legal decision system.
+
 ## Technology and methods
 
 - Python, JSON and CSV
