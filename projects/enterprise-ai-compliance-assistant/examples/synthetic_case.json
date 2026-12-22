@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "case_id":"DEMO-001",
+  "system":"Fictional enterprise document assistant",
+  "evidence":[
+    {"evidence_id":"E-01","status":"provided","reference":"illustrative-risk-register-v1"},
+    {"evidence_id":"E-02","status":"draft","reference":"illustrative-evaluation-plan"},
+    {"evidence_id":"E-03","status":"missing"},
+    {"evidence_id":"E-04","status":"provided","reference":"illustrative-system-card"},
+    {"evidence_id":"E-05","status":"missing"}
+  ],
+  "incident":{"severity":"unknown","description":"Synthetic example: unconfirmed report of inappropriate output."}
+}
