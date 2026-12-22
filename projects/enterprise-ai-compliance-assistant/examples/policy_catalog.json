@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "version": "fictional-security-policy-v1",
+  "sources": [
+    {"source_id":"P-01","text":"Before review, record foreseeable misuse, affected parties and assigned mitigation owners."},
+    {"source_id":"P-02","text":"Review and retain test evidence for each identified safety control, including known limitations."},
+    {"source_id":"P-03","text":"Maintain an incident triage procedure, escalation owner and documented legal review path."},
+    {"source_id":"P-04","text":"Maintain an intended-use boundary, reviewer-facing system documentation and unresolved risk register."},
+    {"source_id":"P-05","text":"Require documented human authorization before deployment decisions; automation may not approve release."}
+  ],
+  "controls": [
+    {"control_id":"C-01","source_id":"P-01","objective":"Misuse and risk assessment","owner":"Safety program lead","evidence_id":"E-01"},
+    {"control_id":"C-02","source_id":"P-02","objective":"Safety evaluation evidence","owner":"Evaluation lead","evidence_id":"E-02"},
+    {"control_id":"C-03","source_id":"P-03","objective":"Incident escalation and reporting procedure","owner":"Incident response lead","evidence_id":"E-03"},
+    {"control_id":"C-04","source_id":"P-04","objective":"Technical documentation and intended-use boundaries","owner":"Product lead","evidence_id":"E-04"},
+    {"control_id":"C-05","source_id":"P-05","objective":"Accountable human review","owner":"Risk committee","evidence_id":"E-05"}
+  ]
+}
